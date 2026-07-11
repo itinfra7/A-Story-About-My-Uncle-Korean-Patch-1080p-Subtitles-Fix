@@ -16,3 +16,11 @@
 
 - 원 한국어 번역: [Eueeeeeeeek (으잌)](https://eueeeeeeeek.kr/156)
 - 1080p 자막 수정 패치 제작: [itinfra7](https://github.com/itinfra7)
+
+## 패치 적용 전
+
+<img width="2560" height="1080" alt="2560x1080" src="https://github.com/user-attachments/assets/7304ff0f-1659-46e0-b4c1-12ab75eadedc" />
+
+## 패치 적용 후
+
+<img width="2560" height="1080" alt="2560x1080_fixed" src="https://github.com/user-attachments/assets/68131b35-409b-453f-bd40-b3a8e207ac90" />
